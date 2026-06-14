@@ -1,9 +1,8 @@
 # One Universe One Life — 동양 몽환적 영상 타이틀
 
-### ▶︎ [지금 바로 보기 (Live Preview)](https://htmlpreview.github.io/?https://github.com/lgw7126/claude-landing-page_01/blob/main/index.html)
+### ▶︎ [지금 바로 보기 (Live Preview)](https://lgw7126.github.io/claude_design_landing_page_01/)
 
-> 위 링크를 클릭하면 별도 설치 없이 브라우저에서 바로 랜딩 페이지가 열립니다.
-> (GitHub Pages를 켜면 `https://lgw7126.github.io/claude-landing-page_01/` 주소로도 볼 수 있습니다.)
+> **GitHub Pages 활성화 필요** — 저장소 **Settings → Pages → Branch: main → Save** 를 누르면 위 링크로 바로 열립니다.
 
 ---
 
@@ -18,9 +17,12 @@
 - **반응형 레터박스** — 1080×1920 고정 캔버스를 어떤 화면 크기에도 검은 여백으로 맞춰 표시
 - **자체 완결형** — 배경 이미지가 HTML 안에 포함되어 있어 파일 하나로 어디서나 동작
 
-## 사용 방법
+## GitHub Pages 켜는 방법
 
-`index.html` 파일을 브라우저로 열기만 하면 됩니다. 외부 의존성은 웹폰트(Google Fonts)뿐입니다.
+1. 저장소 상단 탭 **Settings** 클릭
+2. 왼쪽 메뉴 **Pages** 클릭
+3. Branch를 **main**, 폴더를 **/ (root)** 로 설정 후 **Save**
+4. 1~2분 후 `https://lgw7126.github.io/claude_design_landing_page_01/` 으로 접속
 
 ## 기술
 
